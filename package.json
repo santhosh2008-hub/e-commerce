@@ -1,0 +1,1 @@
+{"name":"mern-shop","private":true,"scripts":{"install:all":"npm i --prefix server && npm i --prefix client","seed":"npm run seed --prefix server","server":"npm run dev --prefix server","client":"npm run dev --prefix client"}}
